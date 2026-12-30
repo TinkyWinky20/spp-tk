@@ -171,3 +171,11 @@ table.tabel { width: 100%; border-collapse: collapse; font-size: 14.5px; }
 @media (max-width: 520px) { .g4 { grid-template-columns: 1fr 1fr; } .balok .nil { font-size: 22px; } }
 .form-baris { display: grid; grid-template-columns: var(--kol); gap: 8px; align-items: end; }
 @media (max-width: 900px) { .form-baris { grid-template-columns: 1fr 1fr; } .form-baris > :first-child { grid-column: 1 / -1; } }
+
+/* ---------- absensi ---------- */
+.pilih { display: flex; gap: 6px; flex-wrap: wrap; }
+.pilih label { cursor: pointer; }
+.pilih input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.pilih span { display: inline-block; padding: 6px 13px; border-radius: 999px; border: 1.5px solid var(--garis2); background: #fff; font-weight: 700; font-size: 13.5px; }
+.pilih input:checked + span { background: var(--plum); border-color: var(--tinta); }
+.pilih input:focus-visible + span { outline: 2px solid var(--biru); outline-offset: 2px; }

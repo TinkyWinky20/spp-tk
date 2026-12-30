@@ -17,6 +17,7 @@ export default async function PanelLayout({ children }: { children: React.ReactN
     { judul: "Utama", item: [
       { href: "/dashboard", label: "Beranda", ikon: "rumah" },
       { href: "/siswa", label: "Data siswa", ikon: "anak" },
+      { href: "/absensi", label: "Absensi", ikon: "kalender" },
     ] },
     { judul: "Keuangan", item: [
       ...(keu ? [
