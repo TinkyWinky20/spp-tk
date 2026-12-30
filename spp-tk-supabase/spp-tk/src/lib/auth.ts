@@ -16,7 +16,7 @@ const sha = (s: string) => createHash("sha256").update(s).digest("hex");
 export async function buatSesi(penggunaId: number) {
   const token = randomBytes(32).toString("base64url");
   await exec("DELETE FROM sesi WHERE expires_at < NOW()");
-  await exec("INSERT INTO sesi (token, pengguna_id, expires_at) VALUES (?, ?, NOW() + make_interval(secs => ?)", [sha(token), penggunaId, UMUR_SESI]);
+  await exec("INSERT INTO sesi (token, pengguna_id, expires_at) VALUES (?, ?, NOW() + make_interval(secs => ?))", [sha(token), penggunaId, UMUR_SESI]);
   (await cookies()).set(COOKIE, token, {
     httpOnly: true, sameSite: "lax", path: "/", maxAge: UMUR_SESI,
     secure: process.env.NODE_ENV === "production" && (process.env.APP_URL || "").startsWith("https://"),
