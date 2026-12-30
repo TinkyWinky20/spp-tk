@@ -1,5 +1,5 @@
 // Busur pelangi bertumpuk ala mainan kayu Montessori (warna flat, tanpa gradasi)
-const WARNA = ["#cf6a4c", "#e2a33a", "#6f9367", "#5a83a6", "#94688a"];
+const WARNA = ["#ff6200", "#ffa53d", "#b98bd0", "#6f4fa0", "#16110d"];
 
 export default function Pelangi({ w = 120, lapis = 5, warna = WARNA }: { w?: number; lapis?: number; warna?: string[] }) {
   const h = w / 2;
